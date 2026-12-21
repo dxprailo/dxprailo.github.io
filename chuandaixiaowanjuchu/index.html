@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>穿戴小玩具出街任务笔趣阁_穿戴小玩具出街任务清单_穿戴小玩具出街任务指南</title>
+<meta name="description" content="穿戴小玩具出街任务笔趣阁，提供穿戴小玩具出街任务清单、入门指南与真实体验解析，帮你规划路线、控制节奏与安全返程，轻松完成每一次出街任务。">
+<meta name="keywords" content="穿戴小玩具出街任务,穿戴小玩具出街任务笔趣阁,穿戴小玩具出街任务清单,穿戴小玩具出街任务指南,出街任务安全守则">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2b3a67">
+<link rel="canonical" href="https://example.com/chuandai-xiaowanju-chujie-renwu/">
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#3f5aa6;
+  --brand-soft:#e9eefb;
+  --accent:#d95f4b;
+  --accent-soft:#fdeeea;
+  --ink:#1d2330;
+  --ink-2:#4a5365;
+  --line:#dfe3ee;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,58,103,.10);
+  --shadow-hover:0 16px 40px rgba(43,58,103,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:.95rem;padding:.5rem .9rem;border-radius:10px;cursor:pointer
+}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.2s
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand)}
+/* hero */
+.hero{position:relative;padding:3.4rem 0 3rem;background:
+  radial-gradient(1000px 420px at 12% -10%,var(--brand-soft),transparent 70%),
+  radial-gradient(800px 360px at 96% 10%,var(--accent-soft),transparent 70%),
+  var(--bg);
+  overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-2);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;box-shadow:var(--shadow)
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.5px
+}
+.hero h1 span{color:var(--brand-2)}
+.hero-lead{color:var(--ink-2);font-size:1.03rem;max-width:46em}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-hover);border:6px solid #fff}
+.hero-figure figcaption{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(43,58,103,.86);color:#fff;font-size:.82rem;
+  padding:.6rem .9rem;border-radius:12px;line-height:1.5
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:60em;margin-bottom:1.8rem}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:.35rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .num{
+  display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.4rem
+}
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:200px}
+.search-box input{
+  flex:1;padding:.62rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:var(--bg);color:var(--ink)
+}
+.search-box input::placeholder{color:#96a0b5}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  padding:.4rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+.task-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.task{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s
+}
+.task:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.task img{aspect-ratio:16/10;object-fit:cover}
+.task-body{padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.task-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--brand-2);font-weight:600}
+.task-meta span{background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px}
+.task h3{margin:0;font-size:1.06rem;line-height:1.45}
+.task p{margin:0;color:var(--ink-2);font-size:.92rem}
+.task-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.icon-btn.is-saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.3rem 1.3rem;position:relative;box-shadow:var(--shadow);counter-increment:step
+}
+.step::before{
+  content:counter(step);
+  position:absolute;top:-14px;left:1.3rem;width:2.4rem;height:2.4rem;border-radius:50%;
+  background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;box-shadow:var(--shadow)
+}
+.step h3{margin:.7rem 0 .45rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-hover)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem}
+.check-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .95rem;font-size:.93rem;color:var(--ink-2)
+}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.8rem;font-weight:800
+}
+/* qa */
+.faq-list{display:grid;gap:.8rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow);transition:.2s
+}
+details.faq[open]{border-color:var(--brand-2)}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--brand-2);font-size:1.3rem;font-weight:700;line-height:1}
+details.faq[open] summary::after{content:"–"}
+details.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:.25s}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700}
+.news h3{font-size:1.02rem;margin:.4rem 0 .5rem;line-height:1.45}
+.news p{margin:0 0 .8rem;color:var(--ink-2);font-size:.92rem}
+.news button{
+  background:none;border:none;color:var(--brand-2);font-weight:700;font-size:.88rem;
+  cursor:pointer;padding:0;font-family:inherit;border-bottom:1px solid transparent;transition:.2s
+}
+.news button:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.news .more{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:var(--ink-2);font-size:.9rem}
+/* author strip */
+.author-strip{
+  display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow)
+}
+.author-strip img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid var(--brand-soft)}
+.author-strip h3{margin:0 0 .3rem;font-size:1.1rem}
+.author-strip p{margin:0 0 .8rem;color:var(--ink-2);font-size:.93rem;max-width:52em}
+.link-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:80
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(29,35,48,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:90
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-hover);border:1px solid var(--line);max-height:88vh;overflow:auto
+}
+.modal-panel h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-panel p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.modal-close{
+  float:right;background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  width:2rem;height:2rem;cursor:pointer;color:var(--ink-2);font-size:1rem;font-family:inherit
+}
+/* footer */
+.site-footer{background:var(--brand);color:#cfd8f2;padding:2.7rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#cfd8f2;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#a9b6dd
+}
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:70
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:2.4rem 0 2.2rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem}
+  .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="穿戴小玩具出街任务首页">
+      <span class="logo-mark">任</span>
+      <span>穿戴小玩具出街任务</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">任务认知</a></li>
+        <li><a href="#tasks">任务清单</a></li>
+        <li><a href="#flow">执行流程</a></li>
+        <li><a href="#safety">安全与边界</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#news">动态观察</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">☀ 2026 年 12 月更新版</span>
+        <h1>穿戴小玩具出街任务 <span>完整清单与执行指南</span></h1>
+        <p class="hero-lead">穿戴小玩具出街任务笔趣阁，把一次看似随意的出门变成有节奏、有边界、可复盘的小型体验。这里汇总了路线设计、节奏控制、时间节点与返程收尾的关键要点，覆盖新手第一趟到熟悉者的进阶玩法，帮助你在任何天气、任何时段都保持从容。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#tasks">查看任务清单</a>
+          <a class="btn btn-ghost" href="#flow">阅读执行流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>条主题任务</span></div>
+          <div><strong>8</strong><span>个执行阶段</span></div>
+          <div><strong>12</strong><span>项安全核对</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="傍晚城市街道上行走的行人，穿戴小玩具出街任务常见的路线场景" loading="eager" width="900" height="600">
+        <figcaption>穿戴小玩具出街任务笔趣阁推荐：选择灯光明亮、人流稳定的街区作为首次路线。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Understanding</span>
+        <h2>什么是穿戴小玩具出街任务</h2>
+        <p>它不是一场比赛，而是一套把注意力、时间与空间重新组织起来的生活练习。理解任务的性质，比记住步骤更重要。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>以“出街”为线索</h3>
+          <p>穿戴小玩具出街任务的核心不是物品本身，而是出门这个动作。购买、导航、等红灯、进店、返程，每个环节都可以成为任务节点，让日常路线产生新的意义。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>以“清单”为骨架</h3>
+          <p>一份好的清单会把模糊的冲动拆成清晰的顺序：先确认状态，再选择路线，然后设定节点，最后收尾复盘。清单越具体，执行时的心理负担越低。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>以“节奏”为关键</h3>
+          <p>慢于人流的节奏容易紧张，快于人流又容易失控。任务设计强调在自然步速内完成节点，让身体状态与街道节奏保持一致。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>以“复盘”为收尾</h3>
+          <p>每次出街任务结束后记录三件事：完成了哪些节点、哪些环节偏紧、下次要删掉什么。记录本身就是任务的一部分，也是长期坚持的支点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="tasks">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Task List</span>
+        <h2>穿戴小玩具出街任务清单</h2>
+        <p>按主题筛选或直接搜索关键词，找到适合当下时间与体力的那一项。点赞与收藏会即时保存在本页，方便下次快速回到目标任务。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="taskSearch">搜索任务</label>
+          <input id="taskSearch" type="search" placeholder="搜索：街区、夜间、短途、进阶…" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="按主题筛选任务">
+          <button class="tag is-active" type="button" data-tag="all">全部</button>
+          <button class="tag" type="button" data-tag="入门">入门</button>
+          <button class="tag" type="button" data-tag="夜间">夜间</button>
+          <button class="tag" type="button" data-tag="短途">短途</button>
+          <button class="tag" type="button" data-tag="进阶">进阶</button>
+        </div>
+      </div>
+
+      <p class="hint" id="taskCount">当前显示 6 条任务</p>
+
+      <div class="task-grid" id="taskGrid">
+        <article class="task" data-tag="入门" data-keywords="写字楼 午间 短途 首次 步行">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="午间写字楼区域步行的城市街景，适合穿戴小玩具出街任务的入门路线" loading="lazy" width="800" height="500">
+          <div class="task-body">
+            <div class="task-meta"><span>入门</span><span>40 分钟</span></div>
+            <h3>午间写字楼环线</h3>
+            <p>从楼宇出口出发，绕行两条主干道，在便利店完成一次停留，再沿原路返回。节点少、人流稳定，适合第一趟穿戴小玩具出街任务。</p>
+            <div class="task-actions">
+              <button class="icon-btn like" type="button" data-id="t1">♡ 点赞 <b>28</b></button>
+              <button class="icon-btn save" type="button" data-id="t1">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="task" data-tag="夜间" data-keywords="河堤 夜间 灯光 慢走 通勤">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="夜间城市灯光下的河堤步道，适合穿戴小玩具出街任务夜间慢走路线" loading="lazy" width="800" height="500">
+          <div class="task-body">
+            <div class="task-meta"><span>夜间</span><span>60 分钟</span></div>
+            <h3>河堤灯带慢走</h3>
+            <p>选择有连续照明的河堤步道，以匀速慢走完成三公里往返。夜间任务强调可视、可联络、可退出，路线沿途至少保留两处补给点。</p>
+            <div class="task-actions">
+              <button class="icon-btn like" type="button" data-id="t2">♡ 点赞 <b>41</b></button>
+              <button class="icon-btn save" type="button" data-id="t2">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="task" data-tag="短途" data-keywords="地铁 站厅 换乘 短途 通勤">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" alt="地铁站厅通道与换乘指引，穿戴小玩具出街任务短途通勤节点" loading="lazy" width="800" height="500">
+          <div class="task-body">
+            <div class="task-meta"><span>短途</span><span>25 分钟</span></div>
+            <h3>站厅换乘双节点</h3>
+            <p>利用一次正常通勤完成两个节点：进站安检后的短暂停留，与出站口的步行收尾。全程不超过半小时，强调自然与不引人注意。</p>
+            <div class="task-actions">
+              <button class="icon-btn like" type="button" data-id="t3">♡ 点赞 <b>19</b></button>
+              <button class="icon-btn save" type="button" data-id="t3">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="task" data-tag="进阶" data-keywords="商圈 周末 人流 长线 多节点">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="周末繁忙的商业街区人流，穿戴小玩具出街任务进阶长线场景" loading="lazy" width="800" height="500">
+          <div class="task-body">
+            <div class="task-meta"><span>进阶</span><span>90 分钟</span></div>
+            <h3>周末商圈五节点</h3>
+            <p>在两条商业街之间设置五个节点，每个节点停留不超过十分钟，节点间隔步行十分钟。重点在于控制整体时长与体力分配。</p>
+            <div class="task-actions">
+              <button class="icon-btn like" type="button" data-id="t4">♡ 点赞 <b>52</b></button>
+              <button class="icon-btn save" type="button" data-id="t4">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="task" data-tag="入门" data-keywords="公园 清晨 慢跑 短途 低强度">
+          <img src="https://images.unsplash.com/photo-1476820865390-c52aeebb9891?auto=format&fit=crop&w=800&q=80" alt="清晨公园林荫步道，穿戴小玩具出街任务低强度晨间路线" loading="lazy" width="800" height="500">
+          <div class="task-body">
+            <div class="task-meta"><span>入门</span><span>35 分钟</span></div>
+            <h3>清晨公园两圈</h3>
+            <p>在人少的清晨完成两圈环园步行，中途在长椅休息三分钟。清晨路线空气好、干扰少，适合把注意力放在呼吸与步频上。</p>
+            <div class="task-actions">
+              <button class="icon-btn like" type="button" data-id="t5">♡ 点赞 <b>24</b></button>
+              <button class="icon-btn save" type="button" data-id="t5">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="task" data-tag="夜间" data-keywords="夜市 夜间 人流 短途 观察">
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80" alt="夜间熙熙攘攘的集市街道，穿戴小玩具出街任务夜间观察路线" loading="lazy" width="800" height="500">
+          <div class="task-body">
+            <div class="task-meta"><span>夜间</span><span>45 分钟</span></div>
+            <h3>夜市单循环观察</h3>
+            <p>沿夜市主街走一个完整循环，记录三处最放松与最紧张的位置。任务不追求速度，而是练习在人群中保持稳定节奏与清晰判断。</p>
+            <div class="task-actions">
+              <button class="icon-btn like" type="button" data-id="t6">♡ 点赞 <b>33</b></button>
+              <button class="icon-btn save" type="button" data-id="t6">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有匹配的任务，试试更换关键词或切换主题筛选。</div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Execution Flow</span>
+        <h2>穿戴小玩具出街任务的执行流程</h2>
+        <p>把一趟出街任务拆成八个阶段，每个阶段都有明确目标与退出条件，减少临场决策带来的消耗。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>状态确认</h3>
+          <p>出门前确认睡眠、饮食与情绪状态。若前一晚睡眠不足五小时，把任务强度下调一档，或直接改为短途。</p>
+        </article>
+        <article class="step">
+          <h3>路线预演</h3>
+          <p>在地图上先把路线走一遍，确认照明、补给点、可休息位置与返程方式，避免临时改道造成节奏紊乱。</p>
+        </article>
+        <article class="step">
+          <h3>节点设定</h3>
+          <p>为路线设置两到五个节点，节点之间保持等距。节点是一种安全感锚点，提醒你随时可以停下来、也随时可以继续。</p>
+        </article>
+        <article class="step">
+          <h3>节奏起步</h3>
+          <p>出门前五分钟刻意放慢，用更慢的步频进入状态。起步过快是新手最常见的问题，会把整趟任务的紧张感提前消耗完。</p>
+        </article>
+        <article class="step">
+          <h3>中途微调</h3>
+          <p>察觉拥挤或不适就缩短节点停留，选择更明亮的一侧人行道。穿戴小玩具出街任务的第一原则是随时可退出。</p>
+        </article>
+        <article class="step">
+          <h3>补给与休息</h3>
+          <p>每四十五分钟安排一次补水与三分钟静态休息，优先选择便利店、书店或商圈休息区等有明确停留理由的地方。</p>
+        </article>
+        <article class="step">
+          <h3>返程收尾</h3>
+          <p>返程不追逐进度，按照原路返回或选择最短路径。收尾阶段要留出至少十分钟缓冲，让身体状态平稳回落。</p>
+        </article>
+        <article class="step">
+          <h3>记录复盘</h3>
+          <p>写三行记录：完成节点数、最紧的环节、下次要删除的一步。记录越简短越容易坚持，也越能沉淀出适合自己的路线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="safety">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80" alt="手持智能手机查看城市地图与路线，穿戴小玩具出街任务路线规划示意" loading="lazy" width="900" height="600">
+      </figure>
+      <div>
+        <span class="eyebrow">Safety &amp; Boundary</span>
+        <h2>安全边界与状态核对</h2>
+        <p>任务可以重复，身体与情绪不能透支。下面这份核对表建议在每次出门前快速过一遍，用时不超过两分钟。</p>
+        <ul class="check-list">
+          <li>衣物与随身物品已检查，外侧无可被勾挂的松散部件。</li>
+          <li>路线避开施工区、无照明小巷与夜间封闭路段。</li>
+          <li>手机电量充足，保持可联络；告知一位亲友大致路线与返程时间。</li>
+          <li>不进入私人空间，不影响他人，不使用任何具备拍摄功能的记录行为。</li>
+          <li>身体出现明显不适时立刻结束任务，就近找到安全停留点后再处理。</li>
+          <li>返程后补充水分与热量，检查皮肤与身体状态，并完成简短记录。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>穿戴小玩具出街任务常见问题</h2>
+        <p>关于时长、天气、新手节奏与复盘方式的集中回答，点击标题即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>第一次做穿戴小玩具出街任务，多长时间合适？</summary>
+          <p>建议控制在二十五到四十分钟之间，路线只设两个节点。第一次的目标不是完成度，而是熟悉节奏与判断身体反馈。宁可提前结束，也不要硬撑到计划终点。</p>
+        </details>
+        <details class="faq">
+          <summary>天气不好还能出街吗？</summary>
+          <p>小雨或高温时段建议改为商场内部环线或短途地铁换乘任务，避免长时间暴露在户外。湿滑路面、雷雨与极端高温天气应直接取消，改期比勉强执行更合理。</p>
+        </details>
+        <details class="faq">
+          <summary>任务中途感到紧张怎么办？</summary>
+          <p>先移动到最近的明亮区域或店内，缩短停留时间，然后按原路返回。紧张是节奏问题而非能力问题，通常把步频降低、减少节点数量就能缓解。</p>
+        </details>
+        <details class="faq">
+          <summary>任务清单里的点赞和收藏会保存吗？</summary>
+          <p>会保存在当前页面的浏览记录中。点赞数会即时变化，收藏状态会以高亮显示，刷新前一直有效，便于对照目标逐项完成。</p>
+        </details>
+        <details class="faq">
+          <summary>如何判断一次出街任务是否合格？</summary>
+          <p>看三点：是否按计划完成节点、是否有清晰的身体反馈、是否愿意再走一次。三项里有两项成立，就是一次合格的穿戴小玩具出街任务。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>动态观察与体验笔记</h2>
+        <p>关于路线环境、时段选择与节奏管理的持续记录，帮助把任务清单用得更顺手。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>冬季夜间路线，照明比距离更重要</h3>
+          <p>入冬后日落提前，夜间任务应把照明连续性放在首位。灯带完整的河堤步道与商圈外环，比近而暗的捷径更值得选择。</p>
+          <button type="button" class="expand-news">展开详情</button>
+          <div class="more">建议记录每条路线的“最暗点”位置，下次直接绕开。若某段超过三分钟无照明，应判定为不适合夜间任务的路线，替换成亮度稳定的备选方案。</div>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>工作日午间的三十分钟，如何安排两个节点</h3>
+          <p>午间时间碎片化，适合把节点压缩到两个：出楼后的第一次停留与进楼前的收尾。中间不设停留，用连续步行维持节奏。</p>
+          <button type="button" class="expand-news">展开详情</button>
+          <div class="more">午间任务的关键是热身后直接进入自然步速。若电梯排队时间超过五分钟，建议放弃本次任务，避免返程匆忙影响整体体验。</div>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>一周三次，比一次很长时间更有效</h3>
+          <p>把长任务拆成短任务后，执行率明显提高。三次二十五分钟的短途，比一次九十分钟的长线更容易形成稳定节奏，也更少出现中途放弃。</p>
+          <button type="button" class="expand-news">展开详情</button>
+          <div class="more">短任务的优势在于容错高：天气、体力、时间任意一项出问题，都可以快速调整。稳定重复本身就是任务最重要的组成部分。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="author">
+    <div class="container">
+      <div class="author-strip">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="穿戴小玩具出街任务专栏作者头像" loading="lazy" width="200" height="200">
+        <div>
+          <h3>专栏作者 · 林叙</h3>
+          <p>长期记录城市路线与节奏管理方法，专注把抽象体验拆成可执行的清单。三年间累计整理两百余条出街路线，偏好夜间灯带步道与清晨公园环线。</p>
+          <div class="link-actions">
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="openAuthor">查看作者信息</button>
+            <button class="btn btn-primary" type="button" id="openSubmit">投稿你的路线</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>穿戴小玩具出街任务</h4>
+        <p>穿戴小玩具出街任务笔趣阁，提供任务清单、执行流程与安全核对，帮助每一位实践者用稳定的节奏完成属于自己的出街路线。</p>
+        <p>本页内容为经验整理与流程参考，请结合个人状态与环境条件谨慎判断。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">任务认知</a></li>
+          <li><a href="#tasks">任务清单</a></li>
+          <li><a href="#flow">执行流程</a></li>
+          <li><a href="#safety">安全与边界</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关入口</h4>
+        <ul>
+          <li><a href="#faq">穿-戴小玩具出街任务常见问题</a></li>
+          <li><a href="#news">动态观察与体验笔记</a></li>
+          <li><a href="#author">作者与投稿入口</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 穿戴小玩具出街任务 · 内容更新于 2026 年 12 月 3 日</span>
+      <span>任务清单 / 路线规划 / 安全核对</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" data-close="authorModal" aria-label="关闭">✕</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p>林叙，城市路线与节奏管理记录者。擅长把零散的体验整理成可复用的清单，主张“短途高频”的执行方式，强调每次任务都以安全退出为前提。</p>
+    <p>联系与合作：linxu@example.com<br>提交路线建议：请使用页面下方的投稿入口。</p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭">✕</button>
+    <h3 id="submitModalTitle">投稿你的路线</h3>
+    <p>把你常走的路线按“起点、节点、时长、照明情况”四栏写清楚，越具体越容易通过整理。收到后会纳入下一期任务清单。</p>
+    <p>投稿邮箱：submit@example.com<br>邮件标题请注明“出街任务投稿”。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "穿戴小玩具出街任务",
+      "url": "https://example.com/chuandai-xiaowanju-chujie-renwu/",
+      "inLanguage": "zh-CN",
+      "description": "穿戴小玩具出街任务笔趣阁，提供任务清单、执行流程与安全核对。"
+    },
+    {
+      "@type": "Organization",
+      "name": "穿戴小玩具出街任务",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png",
+      "foundingDate": "2023"
+    },
+    {
+      "@type": "Article",
+      "headline": "穿戴小玩具出街任务 完整清单与执行指南",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Person",
+        "name": "林叙"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "穿戴小玩具出街任务"
+      },
+      "description": "穿戴小玩具出街任务清单、执行流程、安全边界与体验笔记。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 任务筛选 + 搜索 */
+  var grid = document.getElementById('taskGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.task'));
+  var searchInput = document.getElementById('taskSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var countEl = document.getElementById('taskCount');
+  var emptyEl = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countEl.textContent = '当前显示 ' + visible + ' 条任务';
+    emptyEl.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    var saveBtn = e.target.closest('.save');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('b');
+      var liked = likeBtn.classList.toggle('is-liked');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      numEl.textContent = n;
+      likeBtn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<b>' + n + '</b>';
+      showToast(liked ? '已点赞这项任务' : '已取消点赞');
+    }
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，方便下次查看' : '已取消收藏');
+    }
+  });
+
+  /* 资讯展开 */
+  document.querySelectorAll('.expand-news').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var more = btn.nextElementSibling;
+      var isOpen = more.style.display === 'block';
+      more.style.display = isOpen ? 'none' : 'block';
+      btn.textContent = isOpen ? '展开详情' : '收起详情';
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var closeBtn = m.querySelector('.modal-close');
+    if(closeBtn) closeBtn.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+  }
+  document.getElementById('openAuthor').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(closeModal);
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
